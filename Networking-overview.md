@@ -15,18 +15,18 @@ By en:User:Cburnett original work, colorization by en:User:Kbrose - Original art
 # Protocols
 * [TCP](https://en.wikipedia.org/wiki/Transmission_Control_Protocol) vs [UDP](https://en.wikipedia.org/wiki/User_Datagram_Protocol)
 * OSC - the [Open Sound Control](http://opensoundcontrol.org/introduction-osc)
- * messages are generally in a form of an "address" and "value" or "values", for example:
-  * /any/name
-  * /any/name, 1 
-  * /any/name, 1, 23.4, "random characters"
-  * in general, most data types can be sent
- * provides universal control system on the network (not only for sound!)
- * can be done over UDP or TCP (UDP more common)
+  * messages are generally in a form of an "address" and "value" or "values", for example:
+    * /any/name
+    * /any/name, 1 
+    * /any/name, 1, 23.4, "random characters"
+    * in general, most data types can be sent
+  * provides universal control system on the network (not only for sound!)
+  * can be done over UDP or TCP (UDP more common)
 
 # Typical network configuration
 * Each device on a network has an IP address
 * applications/services "listen" (await messages) on a give port
 * connecting:
- * with UDP, just send message to a given IP and port
- * with TCP, a connection needs to be established first
+  * with UDP, just send message to a given IP and port
+  * with TCP, a connection needs to be established first
 
