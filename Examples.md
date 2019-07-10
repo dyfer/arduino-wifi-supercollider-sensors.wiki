@@ -4,6 +4,7 @@
 2. Connect to campus network ([ConnectWithOrWithoutWPA](https://github.com/dyfer/arduino-wifi-supercollider-sensors/tree/master/arduino%20mkr1000%20basic%20examples/ConnectWithOrWithoutWPA))
 3. Connect to network "bodysound" 
 4. Webserver example ([SimpleWebServerWiFi](https://github.com/dyfer/arduino-wifi-supercollider-sensors/tree/master/arduino%20mkr1000%20basic%20examples/SimpleWebServerWiFi)) 
+1. Getting raw data from the acceleromoter [MPU6050_raw](https://github.com/dyfer/arduino-wifi-supercollider-sensors/tree/master/arduino%20mkr1000%20with%20sensors/MPU6050_raw)
 ## Arduino with SuperCollider (basic)
 5. Basic OSC over UDP - send/receive - with SuperCollider
 (Based on Examples -> OSC -> UDPSendBundle and UDPReceive)
