@@ -1,9 +1,10 @@
 This is a very basic outline that should help with understanding the communication protocols we're using
 
 * the most common [TCP/IP model](https://en.wikipedia.org/wiki/Internet_protocol_suite) assumes 4 layers of functionality in networks:
- * application (e.g. OSC)
+ * application (e.g. OSC) (see below)
  * transport (TCP vs UDP)
  * internet (IP address)
+   * ID address vs URL; DNS server
  * link (WiFi or ethernet)
 
 See image from Wikipedia 
