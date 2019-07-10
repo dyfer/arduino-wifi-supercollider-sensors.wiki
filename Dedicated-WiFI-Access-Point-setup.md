@@ -1,0 +1,3 @@
+Using a dedicated access point is useful for reliable connection.
+
+more soon...
