@@ -29,4 +29,8 @@ By en:User:Cburnett original work, colorization by en:User:Kbrose - Original art
 * connecting:
   * with UDP, just send message to a given IP and port
   * with TCP, a connection needs to be established first
+* *we need to know what's our IP address*
+  * Mac: System Preferences -> Network -> (network interface)
+    * or in terminal: `ifconfig` and find applicable network interface on the list
+  * Windows: Control Panel -> Network -> ... -> ... -> ... (...)
 
