@@ -31,6 +31,11 @@ By en:User:Cburnett original work, colorization by en:User:Kbrose - Original art
   * with TCP, a connection needs to be established first
 * *we need to know what's our IP address*
   * Mac: System Preferences -> Network -> (network interface)
-    * or in terminal: `ifconfig` and find applicable network interface on the list
+    * or in terminal: `ifconfig` 
+    * find applicable network interface on the list
+    * `inet` is the IP address; `en0` is usually the WiFi interface on MacBooks
   * Windows: Control Panel -> Network -> ... -> ... -> ... (...)
+    * or in command prompt (`cmd.exe`): `ipconfig`
+    * find applicable network interface on the list
+    * `IPv4` is the IP address
 
