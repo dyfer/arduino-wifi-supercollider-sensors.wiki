@@ -2,11 +2,11 @@ This is a very basic outline that should help with understanding the communicati
 
 # Layers
 * the most common [TCP/IP model](https://en.wikipedia.org/wiki/Internet_protocol_suite) assumes 4 layers of functionality in networks:
- * application (e.g. OSC) (see below)
- * transport (TCP vs UDP)
- * internet (IP address)
-   * IP address vs URL; DNS service
- * link (WiFi or ethernet)
+  * application (e.g. OSC) (see below)
+  * transport (TCP vs UDP)
+  * internet (IP address)
+    * IP address vs URL; DNS service
+  * link (WiFi or ethernet)
 
 See image from Wikipedia 
 By en:User:Cburnett original work, colorization by en:User:Kbrose - Original artwork by en:User:Cburnett, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=1546338
