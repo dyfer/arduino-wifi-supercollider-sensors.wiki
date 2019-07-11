@@ -32,8 +32,8 @@ By en:User:Cburnett original work, colorization by en:User:Kbrose - Original art
 * *we need to know what's our IP address*
   * Mac: System Preferences -> Network -> (network interface)
     * or in terminal: `ifconfig` 
-    * find applicable network interface on the list
-    * `inet` is the IP address; `en0` is usually the WiFi interface on MacBooks
+    * find applicable network interface on the list (`en0` is usually the WiFi interface on MacBooks)
+    * `inet` is the IP address;
   * Windows: Control Panel -> Network -> ... -> ... -> ... (...)
     * or in command prompt (`cmd.exe`): `ipconfig`
     * find applicable network interface on the list
