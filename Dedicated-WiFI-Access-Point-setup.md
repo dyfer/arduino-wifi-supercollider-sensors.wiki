@@ -17,6 +17,8 @@ I've been following these rules in my projects using WiFi:
     * 192.168.0.x is very common default network for home WiFi routers
     * to avoid issues, you might want to choose a different address for your router, like 192.168.12.1 or 10.45.0.1, see [Private network](https://en.wikipedia.org/wiki/Private_network))
 
+Certain wireless routers (e.g. many Linksys models) maintain (mostly) DHCP assignment between reboots, which results in less need for configuration every time the system is turned on.
+
 One caveat is that if you connect to this WiFi network to talk to your Arduino/sensors, you will loose internet access. There are at least 2 ways to solve this:
 * connect router's WAN/internet port to a wired network with internet access
 * use a wired connection between the router and your computer
